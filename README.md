@@ -131,3 +131,22 @@ Phase 3: Infrastructure & Ongoing Governance (7 – 30 Days)
 6.  Assessment Limitations & Conclusion
 Limitations: This assessment relies strictly on supplied reconnaissance outputs, SQL dump excerpts, and nine visual screenshots captured between 22 and 26 November 2026. No authenticated penetration testing, source-code auditing, UDP port scanning, or server-side configuration inspection was performed. Consequently, findings confirm the presence of exposed files and cryptographic flaws but cannot independently verify whether external parties previously accessed the exposed data.
 Conclusion: Mediroza General Hospital faces acute confidentiality and regulatory compliance risks stemming from a publicly exposed HR/shareholder database backup, unauthenticated directory listings, an exposed error log, and trivially crackable patient pathology PDFs. Executing Phase 1 containment actions immediately—followed by forensic log review and cryptographic remediation—will substantially reduce the organisation's external risk posture.
+
+Evidence collected
+<img width="1329" height="564" alt="w4cap3" src="https://github.com/user-attachments/assets/a402b9cb-7fcd-4a1e-a79c-17877d7f7384" />
+<img width="1085" height="303" alt="w4cap2" src="https://github.com/user-attachments/assets/5cdb857f-fb9c-4111-86d9-e57c36c5063d" />
+<img width="1351" height="609" alt="w4cap1" src="https://github.com/user-attachments/assets/2db06f94-f1c0-4625-a5cd-cd6a6563d39c" />
+<img width="1352" height="759" alt="w4pas<img width="809" height="582" alt="w4pdf2" src="https://github.com/user-attachments/assets/46439d4d-438f-4d7b-9830-d133dfbc5f06" />
+<img width="811" height="586" alt="w4pdf1" src="https://github.com/user-attachments/assets/4c59e818-5f43-4632-a878-df7fa84a1c33" />
+scap1" src="https://github.com/user-attachments/assets/cb523496-af8e-4936-8061-cfed91321a0d" />
+<img width="1340" height="610" alt="w4cap5" src="https://github.com/user-attachments/assets/a9103013-978a-4993-b370-5c4013a2b1ab" />
+<img width="1268" height="394" alt="w4cap4" src="https://github.com/user-attachments/assets/442f0d00-70db-4d70-936a-3bb124fc7008" />
+<img width="811" height="586" alt="w4pdf1" src="https://github.com/user-attachments/assets/3ef4b427-d8c9-4e8c-89df-72cb83a1beca" />
+<img width="1333" height="687" alt="w4passcap2" src="https://github.com/user-attachments/assets/847b51df-fd17-4005-be09-096400c5dc5a" />
+<img width="1345" height="642" alt="w4passcap3" src="https://github.com/user-attachments/assets/aac18bad-047f-4ffd-a7f1-accf347664ba" />
+<img width="809" height="582" alt="w4pdf2" src="https://github.com/user-attachments/assets/da3786a7-6798-477f-8817-392ab9da9fff" />
+<img width="796" height="610" alt="w4pdf3" src="https://github.com/user-attachments/assets/348580f6-165d-4981-b346-421a202dc486" />
+<img width="606" height="562" alt="w4pdfcap1" src="https://github.com/user-attachments/assets/79b3be50-7499-451c-8672-c667bebefef8" />
+<img width="585" height="604" alt="w4pdfcap2" src="https://github.com/user-attachments/assets/d9a16161-f25a-4535-b2b5-ab777d93b00c" />
+
+
